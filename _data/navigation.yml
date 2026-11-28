@@ -1,7 +1,10 @@
 menu:
+  - title_en: "Home"
+    titulo_es: "Inicio"
+    url: "/"
   - title_en: "Objects"
     titulo_es: "Objetos"
-    url: /objects/
+    url: "/objects/"
   - title_en: "Glossary"
     titulo_es: "Glosario"
-    url: /glossary/
+    url: "/glossary/"

@@ -2,13 +2,13 @@
 # https://telar.org
 
 # Site Settings
-title: "Alp"
-description: ""
+title: "Painting Noble Status in Colonial Mexico"
+description: "Exploring how Dona Sebastiana de Ordaz uses a family tree to claim that she has both Indigenous and Spanish ancestry to defend her families land and water rights in Colonial Mexico. "
 url: "https://yosvanitrujillo9-dot.github.io"
-baseurl: "/alpaca"
+baseurl: "/Ancestryclaimcolonial"
 author: "yosvanitrujillo9-dot"
-email: ""
-telar_theme: "paisajes"
+email: "yosvanitrujillo9@gmail.com"
+telar_theme: "santa-barbara"
 logo: ""
 telar_language: en
 collection_mode: false
